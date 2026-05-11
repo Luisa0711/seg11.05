@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\segunda11.05.props" />
+</Project>

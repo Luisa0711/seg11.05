@@ -1,0 +1,6 @@
+@segunda11._05_HostAddress = http://localhost:5057
+
+GET {{segunda11._05_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

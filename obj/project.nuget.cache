@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "emaZrBAc02I=",
+  "dgSpecHash": "PtvWYdhjQ2k=",
   "success": true,
-  "projectFilePath": "C:\\Users\\452457624\\Documents\\segunda11.05\\segunda11.05.csproj",
+  "projectFilePath": "C:\\Users\\452457624\\flexa2\\seg11.05\\segunda11.05.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\452457624\\.nuget\\packages\\microsoft.extensions.apidescription.server\\6.0.5\\microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
     "C:\\Users\\452457624\\.nuget\\packages\\microsoft.openapi\\1.2.3\\microsoft.openapi.1.2.3.nupkg.sha512",

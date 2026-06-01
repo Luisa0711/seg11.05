@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\452457624\\Documents\\segunda11.05\\segunda11.05.csproj": {}
+    "C:\\Users\\452457624\\flexa2\\seg11.05\\segunda11.05.csproj": {}
   },
   "projects": {
-    "C:\\Users\\452457624\\Documents\\segunda11.05\\segunda11.05.csproj": {
+    "C:\\Users\\452457624\\flexa2\\seg11.05\\segunda11.05.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\452457624\\Documents\\segunda11.05\\segunda11.05.csproj",
+        "projectUniqueName": "C:\\Users\\452457624\\flexa2\\seg11.05\\segunda11.05.csproj",
         "projectName": "segunda11.05",
-        "projectPath": "C:\\Users\\452457624\\Documents\\segunda11.05\\segunda11.05.csproj",
+        "projectPath": "C:\\Users\\452457624\\flexa2\\seg11.05\\segunda11.05.csproj",
         "packagesPath": "C:\\Users\\452457624\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\452457624\\Documents\\segunda11.05\\obj\\",
+        "outputPath": "C:\\Users\\452457624\\flexa2\\seg11.05\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\452457624\\AppData\\Roaming\\NuGet\\NuGet.Config"
